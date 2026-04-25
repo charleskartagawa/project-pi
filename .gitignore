@@ -1,0 +1,4 @@
+venv/
+nlp-engine/venv/
+node_modules/
+.env

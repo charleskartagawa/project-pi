@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  /* ─── Typography: Plus Jakarta Sans (Designed in Indonesia) ─── */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    @apply antialiased bg-stone-100 text-stone-950;
+  }
+
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(139, 92, 246, 0.2);
+    color: inherit;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in      { animation: fadeIn 0.3s ease both; }
+  .animate-fade-in-up   { animation: fadeInUp 0.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  .animate-scale-in     { animation: scaleIn 0.22s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+  .animate-slide-down   { animation: slideDown 0.2s ease both; }
+  .animate-zoom-in      { animation: zoomIn 0.22s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+
+  .animation-delay-50   { animation-delay: 50ms; }
+  .animation-delay-100  { animation-delay: 100ms; }
+  .animation-delay-150  { animation-delay: 150ms; }
+  .animation-delay-200  { animation-delay: 200ms; }
+  .animation-delay-300  { animation-delay: 280ms; }
+  .animation-delay-400  { animation-delay: 380ms; }
+}
+
+@keyframes fadeIn    { from { opacity: 0; }                            to { opacity: 1; } }
+@keyframes fadeInUp  { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes scaleIn   { from { opacity: 0; transform: scale(0.93); }   to { opacity: 1; transform: scale(1); } }
+@keyframes slideDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes zoomIn    { from { opacity: 0; transform: scale(0.9); }    to { opacity: 1; transform: scale(1); } }
+
+/* ─── Scrollbars ─── */
+.custom-scrollbar::-webkit-scrollbar { width: 4px; height: 4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 99px; }
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #9CA3AF; }
+.hide-scroll-arrows::-webkit-scrollbar { display: none; }
+

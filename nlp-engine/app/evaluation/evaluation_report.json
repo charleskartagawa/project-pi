@@ -1,0 +1,11 @@
+{
+  "agreement_count": 3,
+  "total_cases": 3,
+  "divergence_cases": [],
+  "metrics": {
+    "baseline_avg_conf": 0.5,
+    "hybrid_avg_conf": 0.5,
+    "entropy_shift": 0.0
+  },
+  "agreement_rate": 1.0
+}
